@@ -1,0 +1,14 @@
+# Testing
+pytest>=6.0.0
+pytest-cov>=3.0.0
+pytest-mock>=3.0.0
+
+# Code quality
+black>=22.0.0
+flake8>=4.0.0
+pylint>=2.12.0
+pre-commit>=2.15.0
+
+# Development
+jupyter>=1.0.0
+ipykernel>=6.0.0
